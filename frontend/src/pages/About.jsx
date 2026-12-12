@@ -15,8 +15,8 @@ const TEAM = [
     role: "Fullstack Developer",
     img: "/team/dev2.jpg",
     initials: "EL",
-    github: "https://github.com/Eliot-2006",
-    githubLabel: "@Eliot-2006",
+    github: "https://github.com/eliotboda",
+    githubLabel: "@eliotboda",
     bio: "Fullstack developer on SourceCheck, focused primarily on backend. Built the Nia and Groq pipeline, claim extraction, and verification logic, while also supporting minor frontend implementation to keep product flow and presentation cohesive.",
   },
 ]
